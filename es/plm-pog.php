@@ -5,32 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>IBS Lab - Innovative Banking Solutions | Consultoría Financiera y Product Management</title>
-  <meta name="description" content="IBS Lab ofrece soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs en Italia, Suiza y España para Product Lifecycle Management.">
-  <meta name="keywords" content="banking solutions, product management, POG, product oversight governance, kore labs, consultoría financiera, lifecycle management, compliance bancaria">
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="IBS Lab - Innovative Banking Solutions">
-  <meta property="og:description" content="Soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs para Product Lifecycle Management.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="es_ES">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="IBS Lab - Innovative Banking Solutions">
-  <meta name="twitter:description" content="Soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs.">
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('plm-pog', 'es'); ?>
   
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/hero/hero1.jpg" fetchpriority="high">
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
@@ -51,7 +26,10 @@
         <div class="section__partner">
             <a href="https://korelabs.co/" target="_blank" rel="noopener noreferrer" title="Visita el sitio de Kore Labs"><img src="<?php echo IMAGES_PATH; ?>/kore_logo.svg" alt="Logo Kore Labs - Partner tecnológico" class="section__partner-logo" width="150" height="60" loading="lazy" decoding="async"></a>
             
-            <p>Como <strong>partner de referencia de <a href="https://korelabs.co/" target="_blank" rel="noopener noreferrer" title="Kore Labs - Product Lifecycle Management">KORE Labs</a></strong> y expertos de la plataforma <strong><a href="https://korelabs.co/kore-prm/" target="_blank" rel="noopener noreferrer" title="KorePRM - Product Lifecycle Management">KorePRM®</a> para la gestión del ciclo de vida de productos (Product Lifecycle Management)</strong>, nos ofrecemos para las actividades de configuración y migración, poniendo particular atención a la optimización de los tiempos de realización y de la inversión económica</p>
+            <div>
+              <p>Acompañamos a bancos e intermediarios en la gestión del ciclo de vida de los productos y en los procesos de <strong>Product Oversight and Governance</strong>. Apoyamos la configuración y la migración a <strong><a href="https://korelabs.co/kore-prm/" target="_blank" rel="noopener noreferrer" title="KorePRM - Product Lifecycle Management">KorePRM®</a></strong> para centralizar datos, documentos y decisiones.</p>
+              <p>Somos <strong>partner de referencia de <a href="https://korelabs.co/" target="_blank" rel="noopener noreferrer" title="Kore Labs - Product Lifecycle Management">KORE Labs</a></strong> y expertos en la plataforma KorePRM® para la gestión del ciclo de vida de los productos (Product Lifecycle Management).</p>
+            </div>
         </div>
     </section>
 
@@ -100,6 +78,7 @@
             </div>
       
     </section>
+    <?php include INCLUDES_PATH . '/cta-band.php'; ?>
   </main>
   
   <!-- Footer -->

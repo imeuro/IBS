@@ -14,8 +14,18 @@
 
 // Configurazione ambiente
 define('INCLUDE_SERVER_NAME_IN_PATH', false); // SEMPRE false in produzione
-define('DEVELOPMENT_MODE', true); // Impostare a false in produzione
-define('DISABLE_CACHE_BUSTING', false); // Impostare a true per disabilitare cache busting in produzione
+
+date_default_timezone_set('Europe/Rome');
+
+// Ambiente locale riconosciuto dal nome host: in produzione niente log di debug
+// e nessun finto "invio riuscito" quando la mail non parte.
+// Si usa l'host richiesto dal browser (HTTP_HOST), più affidabile di SERVER_NAME dietro nginx.
+$__host = strtolower(preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST'] ?? ($_SERVER['SERVER_NAME'] ?? 'localhost')));
+define('IS_LOCAL', $__host === 'localhost' || $__host === '127.0.0.1'
+    || substr($__host, -4) === '.dev' || substr($__host, -6) === '.local'
+    || substr($__host, -10) === '.localhost' || substr($__host, -5) === '.test');
+define('DEVELOPMENT_MODE', IS_LOCAL);
+define('DISABLE_CACHE_BUSTING', false); // true per togliere il ?v= dagli asset
 
 // Funzione per determinare il basepath in base all'ambiente
 function getBasePath() {
@@ -121,8 +131,8 @@ function assetWithVersion($relativePath) {
 
 // Funzione sicura per produzione - senza cache busting se ci sono problemi
 function assetWithVersionSafe($relativePath) {
-    // Se il cache busting è disabilitato o siamo in produzione, usa asset() semplice
-    if (DISABLE_CACHE_BUSTING || !DEVELOPMENT_MODE) {
+    // Il cache busting resta attivo anche in produzione, salvo disattivazione esplicita
+    if (DISABLE_CACHE_BUSTING) {
         $result = asset($relativePath);
         if (DEVELOPMENT_MODE) {
             error_log("assetWithVersionSafe (disabled) - input: $relativePath, output: $result");
@@ -130,10 +140,13 @@ function assetWithVersionSafe($relativePath) {
         return $result;
     }
     
-    // In sviluppo, usa la versione con cache busting
+    // Versione con cache busting basato sulla data di modifica del file
     $result = assetWithVersion($relativePath);
     if (DEVELOPMENT_MODE) {
         error_log("assetWithVersionSafe (enabled) - input: $relativePath, output: $result");
     }
     return $result;
-} 
+}
+
+// Mappa delle pagine e helper SEO / navigazione
+require_once __DIR__ . '/inc/site.php';

@@ -5,32 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>Lavora con noi - IBS Lab | Carriere in Banking Solutions e Product Management</title>
-  <meta name="description" content="Unisciti al team IBS Lab! Offriamo opportunità di carriera nel settore banking solutions, product management e consulenza finanziaria. Invia la tua candidatura.">
-  <meta name="keywords" content="lavoro, carriere, banking solutions, product management, IBS Lab, opportunità lavoro, fintech, consulenza finanziaria, candidature"
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="Lavora con noi - IBS Lab">
-  <meta property="og:description" content="Unisciti al team IBS Lab! Opportunità di carriera nel settore banking solutions e product management. Invia la tua candidatura.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="it_IT">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="Lavora con noi - IBS Lab">
-  <meta name="twitter:description" content="Unisciti al team IBS Lab! Opportunità di carriera nel settore banking solutions e product management."
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('careers', 'it'); ?>
   
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
   <?php include INCLUDES_PATH . '/it/head.php'; ?>
@@ -146,7 +121,7 @@
               <label class="checkbox-label">
                 <input type="checkbox" id="privacy" name="privacy" required aria-required="true">
                 <span class="checkbox-custom"></span>
-                <span class="checkbox-text">Accetto l'<a href="<?php echo url('it/privacy-cookie-policy.php'); ?>" target="_blank" rel="noopener">informativa sulla privacy</a> e autorizzo il trattamento dei miei dati personali e del mio CV <span class="required">*</span></span>
+                <span class="checkbox-text">Accetto l'<a href="<?php echo e(page_url('privacy')); ?>" target="_blank" rel="noopener">informativa sulla privacy</a> e autorizzo il trattamento dei miei dati personali e del mio CV <span class="required">*</span></span>
               </label>
             </div>
           </div>

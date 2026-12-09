@@ -1,0 +1,28 @@
+<?php
+// Textos de la página "Solicita una demo": traducción al español del texto italiano (fuente: documento IBS Lab "Testi completi")
+return [
+    'title' => 'Solicita una demo de Compliance HUB',
+    'intro' => 'Rellena el formulario para concertar una demostración. Si quieres, indícanos qué normativa o flujo deseas analizar en detalle.',
+    'demo_note' => 'En la demo seguiremos una notificación desde la validación de los datos hasta los resultados, mostrando dónde encontrar las anomalías y el histórico de las verificaciones.',
+    'required_note' => 'Los campos marcados con asterisco son obligatorios',
+    'optional' => 'opcional',
+    'name' => 'Nombre y apellidos',
+    'company' => 'Empresa',
+    'email' => 'Email profesional',
+    'role' => 'Cargo',
+    'flow' => '¿Qué flujo quieres analizar en detalle?',
+    'flow_placeholder' => 'Por ejemplo EMIR, SFTR, MiFIR…',
+    'callback' => 'Prefiero recibir una llamada',
+    'phone' => 'Teléfono',
+    'privacy_before' => 'He leído la ',
+    'privacy_link' => 'información sobre el tratamiento de datos personales',
+    'privacy_after' => ' y consiento el tratamiento de mis datos para que se pongan en contacto conmigo.',
+    'submit' => 'Solicita una demo',
+    'sending' => 'Enviando…',
+    'msg_required' => 'Rellena los campos obligatorios: nombre y apellidos, empresa y email profesional.',
+    'msg_email' => 'Introduce una dirección de email válida.',
+    'msg_phone' => 'Indica un número de teléfono para que te llamemos.',
+    'msg_privacy' => 'Para enviar la solicitud es necesario aceptar la información sobre el tratamiento de datos personales.',
+    'msg_error' => 'No hemos podido enviar la solicitud. Inténtalo de nuevo o escríbenos a info@ibslab.eu.',
+    'msg_success' => 'Solicitud recibida. Nos pondremos en contacto contigo para concertar la demo de Compliance HUB.',
+];

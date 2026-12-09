@@ -5,31 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>Privacy Policy - IBS Lab S.r.l.</title>
-  <meta name="description" content="Informativa sulla privacy di IBS Lab S.r.l. Scopri come trattiamo i tuoi dati personali in conformità al GDPR.">
-  <meta name="keywords" content="privacy policy, GDPR, IBS Lab, trattamento dati personali">
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="Privacy Policy - IBS Lab S.r.l.">
-  <meta property="og:description" content="Informativa sulla privacy di IBS Lab S.r.l.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="it_IT">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="Privacy Policy - IBS Lab S.r.l.">
-  <meta name="twitter:description" content="Informativa sulla privacy di IBS Lab S.r.l.">
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('privacy', 'it'); ?>
   
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
   <?php include INCLUDES_PATH . '/it/head.php'; ?>

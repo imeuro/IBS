@@ -5,31 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>Cookie Policy - IBS Lab S.r.l.</title>
-  <meta name="description" content="Cookie policy di IBS Lab S.r.l. Scopri quali cookie utilizziamo e come gestirli.">
-  <meta name="keywords" content="cookie policy, cookie, IBS Lab, gestione cookie">
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="Cookie Policy - IBS Lab S.r.l.">
-  <meta property="og:description" content="Cookie policy di IBS Lab S.r.l. Scopri quali cookie utilizziamo e come gestirli.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="it_IT">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="Cookie Policy - IBS Lab S.r.l.">
-  <meta name="twitter:description" content="Cookie policy di IBS Lab S.r.l. Scopri quali cookie utilizziamo e come gestirli.">
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('cookie', 'it'); ?>
   
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
   <?php include INCLUDES_PATH . '/it/head.php'; ?>

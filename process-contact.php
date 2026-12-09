@@ -13,7 +13,10 @@ header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: POST');
 header('Access-Control-Allow-Headers: Content-Type');
 
-// Riga 10: Inserimento struttura messaggi multilingua
+// Lingua della richiesta (serve a tutti i messaggi di risposta)
+$lang = isset($_POST['lang']) && in_array($_POST['lang'], ['it', 'en', 'es']) ? $_POST['lang'] : 'it';
+
+// Messaggi multilingua
 $messages = [
     'success' => [
         'it' => 'Messaggio inviato con successo! Ti risponderemo al più presto.',
@@ -76,8 +79,6 @@ $messages = [
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     // Riga 25: Sostituzione messaggio metodo non consentito
     http_response_code(405);
-    // Riga 60: Recupero lingua dal POST
-    $lang = isset($_POST['lang']) && in_array($_POST['lang'], ['it', 'en', 'es']) ? $_POST['lang'] : 'it';
     echo json_encode(['success' => false, 'message' => $messages['method_not_allowed'][$lang]]);
     exit;
 }
@@ -233,20 +234,16 @@ try {
         $lastError = error_get_last();
         // error_log("Mail function failed. Last error: " . ($lastError ? $lastError['message'] : 'unknown'));
         
-        // Fallback: salva il contatto in un file per sviluppo
-        $fallbackFile = __DIR__ . '/contact-fallback.log';
-        $fallbackData = date('Y-m-d H:i:s') . " - CONTACT FALLBACK\n" . $emailBody . "\n" . str_repeat('-', 50) . "\n\n";
-        file_put_contents($fallbackFile, $fallbackData, FILE_APPEND | LOCK_EX);
-        
-        // Riga 165: Sostituzione messaggio successo modalità sviluppo
-        if (defined('DEVELOPMENT_MODE') && DEVELOPMENT_MODE) {
-            // error_log("Contact saved to fallback file due to mail failure");
+        // Solo in locale: la mail non parte, il contatto finisce in logs/ per poterlo verificare
+        if (IS_LOCAL) {
+            $fallbackData = date('Y-m-d H:i:s') . " - CONTACT FALLBACK\n" . $emailBody . "\n" . str_repeat('-', 50) . "\n\n";
+            file_put_contents(__DIR__ . '/logs/contact-fallback.log', $fallbackData, FILE_APPEND | LOCK_EX);
             echo json_encode([
-                'success' => true, 
+                'success' => true,
                 'message' => $messages['development_success'][$lang]
             ]);
         } else {
-            // Riga 170: Sostituzione messaggio errore invio email
+            error_log('Contact form: mail() failed');
             throw new Exception($messages['email_send_error'][$lang]);
         }
     }

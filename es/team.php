@@ -5,32 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>IBS Lab - Innovative Banking Solutions | Consultoría Financiera y Product Management</title>
-  <meta name="description" content="IBS Lab ofrece soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs en Italia, Suiza y España para Product Lifecycle Management.">
-  <meta name="keywords" content="banking solutions, product management, POG, product oversight governance, kore labs, consultoría financiera, lifecycle management, compliance bancaria">
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="IBS Lab - Innovative Banking Solutions">
-  <meta property="og:description" content="Soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs para Product Lifecycle Management.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="es_ES">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="IBS Lab - Innovative Banking Solutions">
-  <meta name="twitter:description" content="Soluciones innovadoras para la gestión del ciclo de vida de productos financieros. Partner oficial de Kore Labs.">
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('team', 'es'); ?>
   
 
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
@@ -44,11 +19,11 @@
     <!-- Soluzioni -->
     <section id="team" class="section section--light" aria-labelledby="team-heading">
 
-      <h1 id="team-heading" class="section__title">NOSOTROS</h1>
+      <h1 id="team-heading" class="section__title">Meet Our Team</h1>
 
       <hr class="ibs__divider" />
 
-      <p><strong>IBSlab</strong>se fundó para ayudar a bancos, gestores de inversiones y aseguradoras con servicios expertos en <strong>Product Lifecycle Management</strong> (PLM), <strong>System Integration & migration</strong> (SI) y <strong>Application Management</strong> (AM), lo que permite una transformación sin fisuras en toda la empresa.</p>
+      <p class="section__lead">El equipo de IBS Lab reúne competencias en reporting regulatorio, integración de sistemas bancarios y soporte operativo. Acompañamos a Compliance, Operations e IT en el análisis de los flujos, la configuración de los controles y la gestión de las anomalías.</p>
 
       <br>
 
@@ -77,6 +52,7 @@
       </div>
         
     </section>
+    <?php include INCLUDES_PATH . '/cta-band.php'; ?>
   </main>
   
   <!-- Footer -->

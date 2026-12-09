@@ -1,7 +1,11 @@
 import initHamburgerMenu from './hamburger-menu.js';
+import { initCtaTracking } from './tracking.js';
 
 // Inizializza il menu hamburger
 initHamburgerMenu();
+
+// Misura i click sui pulsanti "Richiedi una demo"
+initCtaTracking();
 
 // Funzione helper per import sicuri
 const safeImport = async (modulePath) => {
@@ -25,6 +29,11 @@ if (document.body.dataset.page === 'value-proposition') {
 // Importa il form di contatto solo su contacts.php
 if (document.body.dataset.page === 'contacts') {
   safeImport('./contact-form.js');
+}
+
+// Importa il modulo di richiesta demo solo sulla pagina demo
+if (document.body.dataset.page === 'demo') {
+  safeImport('./demo-form.js');
 }
 
 // Importa il form candidature solo su lavora-con-noi.php

@@ -5,32 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Meta Tags -->
-  <title>Work with us - IBS Lab | Careers in Banking Solutions and Product Management</title>
-  <meta name="description" content="Join the IBS Lab team! We offer career opportunities in banking solutions, product management and financial consulting. Send your application.">
-  <meta name="keywords" content="jobs, careers, banking solutions, product management, IBS Lab, job opportunities, fintech, financial consulting, applications">
-  <meta name="author" content="IBS Lab S.r.l.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  
-  <!-- Canonical URL -->
-  <link rel="canonical" href="<?php echo absoluteUrl(); ?>">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="<?php echo absoluteUrl(); ?>">
-  <meta property="og:title" content="Work with us - IBS Lab">
-  <meta property="og:description" content="Join the IBS Lab team! Career opportunities in banking solutions and product management. Send your application.">
-  <meta property="og:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
-  <meta property="og:site_name" content="IBS Lab">
-  <meta property="og:locale" content="en_US">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="<?php echo absoluteUrl(); ?>">
-  <meta name="twitter:title" content="Work with us - IBS Lab">
-  <meta name="twitter:description" content="Join the IBS Lab team! Career opportunities in banking solutions and product management.">
-  <meta name="twitter:image" content="<?php echo absoluteUrl(IMAGES_PATH . '/IBS_logo.png'); ?>">
+  <?php render_seo('careers', 'en'); ?>
   
   <link rel="preload" as="image" href="<?php echo IMAGES_PATH; ?>/IBS_logo.png" fetchpriority="high">
   <?php include INCLUDES_PATH . '/en/head.php'; ?>
@@ -146,7 +121,7 @@
               <label class="checkbox-label">
                 <input type="checkbox" id="privacy" name="privacy" required aria-required="true">
                 <span class="checkbox-custom"></span>
-                <span class="checkbox-text">I accept the <a href="<?php echo url('en/privacy-policy.php'); ?>" target="_blank" rel="noopener">privacy policy</a> and authorize the processing of my personal data and CV <span class="required">*</span></span>
+                <span class="checkbox-text">I accept the <a href="<?php echo e(page_url('privacy')); ?>" target="_blank" rel="noopener">privacy policy</a> and authorize the processing of my personal data and CV <span class="required">*</span></span>
               </label>
             </div>
           </div>

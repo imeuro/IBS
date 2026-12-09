@@ -1714,3 +1714,575 @@ section .people-name * {
   clip: rect(1px, 1px, 1px, 1px) !important;
   white-space: nowrap !important;
 }
+
+/* =====================================================
+   Compliance HUB – componenti aggiunti (dicembre 2026)
+   ===================================================== */
+
+/* L'attributo hidden deve vincere sui display: flex dei form */
+[hidden] {
+  display: none !important;
+}
+
+.header__title {
+  margin: 0;
+  line-height: 0;
+}
+
+/* ---------- Pulsanti ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn--primary {
+  background: rgb(var(--giallo));
+  color: rgb(var(--blu));
+  border: 2px solid rgb(var(--giallo));
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+  background: rgba(var(--giallo), 0.9);
+  box-shadow: 0 4px 14px rgba(var(--giallo), 0.3);
+  transform: translateY(-1px);
+}
+
+.btn--secondary {
+  background: transparent;
+  color: rgb(var(--bianco));
+  border: 2px solid rgba(var(--bianco), 0.6);
+}
+
+.btn--secondary:hover,
+.btn--secondary:focus-visible {
+  border-color: rgb(var(--giallo));
+  color: rgb(var(--giallo));
+}
+
+.btn:focus-visible {
+  outline: 3px solid rgba(var(--giallo), 0.6);
+  outline-offset: 3px;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1.5rem;
+}
+
+.section p a.btn,
+.section p a.btn:hover {
+  border-bottom: none;
+}
+
+.section p a.btn--primary {
+  color: rgb(var(--blu));
+}
+
+/* ---------- Menu: pulsante demo ---------- */
+.nav__item--cta {
+  border-bottom: none;
+  padding: 1.5rem;
+}
+
+.nav__item--cta .nav__cta {
+  width: 100%;
+  text-transform: none;
+}
+
+.nav__item > a[aria-current="page"],
+.nav__submenu a[aria-current="page"] {
+  color: rgb(var(--giallo));
+}
+
+@media (min-width: 1000px) {
+  .nav__list {
+    align-items: center;
+  }
+
+  .nav__item--cta {
+    padding: 0;
+    margin-left: 0.5rem;
+  }
+
+  .nav__item--cta .nav__cta {
+    width: auto;
+    min-height: 0;
+    padding: 10px 24px;
+    font-size: 1rem;
+  }
+
+  .nav__item > a.nav__cta:hover,
+  .nav__item > a.nav__cta:focus {
+    background: rgba(var(--giallo), 0.9);
+    color: rgb(var(--blu));
+  }
+}
+
+/* ---------- Testi di sezione ---------- */
+.section--narrow {
+  max-width: 900px !important;
+}
+
+.section .section__lead {
+  font-size: 1.3rem;
+  line-height: 1.9rem;
+}
+
+.section .section__subtitle {
+  font-family: 'EB Garamond', Garamond, serif;
+  font-size: 1.6rem;
+  line-height: 2rem;
+  color: rgb(var(--bianco));
+  margin: -0.75rem 0 1.25rem 0;
+}
+
+.section .eyebrow {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(var(--bianco), 0.7);
+  margin: 0 0 0.5rem 0;
+}
+
+.section h2.section__heading {
+  font-size: 1.6rem;
+  line-height: 2rem;
+  margin-bottom: 1rem;
+}
+
+.section h3 {
+  color: rgb(var(--giallo));
+  font-size: 1.15rem;
+  line-height: 1.5rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.section .small-print {
+  font-size: 0.9rem;
+  line-height: 1.4rem;
+  color: rgba(var(--bianco), 0.7);
+}
+
+/* ---------- Griglie di schede ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  background: rgba(var(--bianco), 0.05);
+  border: 1px solid rgba(var(--bianco), 0.15);
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem 1rem 1.25rem;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.6rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.card__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: rgb(var(--giallo));
+  color: rgb(var(--blu));
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.card--highlight {
+  border-color: rgba(var(--giallo), 0.6);
+}
+
+@media (min-width: 768px) {
+  .card-grid--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-grid--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .card-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Flusso in fasi ---------- */
+.steps {
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 1rem 1rem 1rem 3.75rem;
+  background: rgba(var(--bianco), 0.05);
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.6rem;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: rgb(var(--giallo));
+  color: rgb(var(--blu));
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.steps strong {
+  display: block;
+  color: rgb(var(--giallo));
+}
+
+@media (min-width: 1000px) {
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ---------- Schermate del prodotto ---------- */
+.screens {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 1.5rem 0 0 0;
+}
+
+.screen {
+  margin: 0;
+}
+
+.screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(var(--bianco), 0.2);
+  background: rgb(var(--dark-blu));
+}
+
+.screen figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.45rem;
+}
+
+.screen figcaption strong {
+  display: block;
+  color: rgb(var(--giallo));
+}
+
+.screen figcaption small {
+  display: block;
+  margin-top: 0.35rem;
+  color: rgba(var(--bianco), 0.6);
+  font-style: italic;
+}
+
+@media (min-width: 1000px) {
+  .screens {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Domande frequenti ---------- */
+.faq {
+  margin: 1.5rem 0 0 0;
+}
+
+.faq details {
+  border-bottom: 1px solid rgba(var(--bianco), 0.15);
+}
+
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding: 1rem 2.5rem 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: rgb(var(--bianco));
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: rgb(var(--giallo));
+  transition: transform 0.2s ease;
+}
+
+.faq details[open] summary::after {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.faq summary:focus-visible {
+  outline: 3px solid rgba(var(--giallo), 0.6);
+  outline-offset: 2px;
+}
+
+.faq details p {
+  padding: 0 0 1rem 0;
+  margin: 0;
+}
+
+/* ---------- Blocco di chiusura con invito alla demo ---------- */
+.cta-band {
+  background: rgba(var(--light-blu), 1);
+  border: 1px solid rgba(var(--giallo), 0.5);
+  border-radius: 12px;
+  text-align: center;
+  padding: 2rem 1.25rem;
+}
+
+.cta-band .cta-band__text {
+  font-size: 1.25rem;
+  line-height: 1.9rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cta-band .btn-group {
+  justify-content: center;
+}
+
+.cta-band .small-print {
+  margin-top: 1.25rem;
+}
+
+/* ---------- Modulo demo ---------- */
+.demo-form {
+  max-width: none;
+}
+
+.form-note {
+  font-size: 0.9rem !important;
+  color: rgba(var(--bianco), 0.75) !important;
+}
+
+.form-optional {
+  font-weight: 400;
+  color: rgba(var(--bianco), 0.65);
+}
+
+.form-input[aria-invalid="true"],
+.form-textarea[aria-invalid="true"],
+.form-input.error,
+.form-textarea.error {
+  outline: 2px solid #e74c3c;
+}
+
+.form-success {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: rgba(var(--giallo), 0.12);
+  border: 1px solid rgb(var(--giallo));
+  color: rgb(var(--bianco));
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  font-weight: 600;
+}
+
+.form-success:focus {
+  outline: none;
+}
+
+/* ---------- Hero della home con il prodotto ---------- */
+.hero--product {
+  min-height: 480px;
+  padding: 3rem 1rem;
+}
+
+.hero__content {
+  max-width: 760px;
+}
+
+.hero__heading {
+  font-family: 'EB Garamond', Garamond, serif;
+  font-weight: 700;
+  font-size: 2.4rem;
+  line-height: 2.6rem;
+  color: rgb(var(--bianco));
+  margin: 0 0 1rem 0;
+  text-shadow: 0 2px 12px rgba(10, 22, 51, 0.7);
+}
+
+.hero__text {
+  font-size: 1.15rem;
+  line-height: 1.8rem;
+  color: rgb(var(--bianco));
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(10, 22, 51, 0.8);
+}
+
+@media (min-width: 768px) {
+  .hero.hero--product {
+    height: auto;
+    max-height: none;
+    min-height: 520px;
+    padding: 4rem 2rem;
+  }
+
+  .hero__heading {
+    font-size: 3.5rem;
+    line-height: 3.7rem;
+  }
+
+  .hero__text {
+    font-size: 1.3rem;
+    line-height: 2rem;
+  }
+}
+
+/* ---------- Team ---------- */
+.people-bio {
+  margin-top: 0.5rem !important;
+  color: rgba(var(--bianco), 0.85);
+}
+
+.section h3.subsection-title {
+  font-size: 1.35rem;
+  margin-top: 2.5rem;
+}
+
+.section.cta-band {
+  margin: 1.5rem auto 3rem auto;
+}
+
+/* Menu desktop più compatto: con il pulsante demo le voci sono cinque */
+@media (min-width: 1000px) {
+  .header__nav {
+    margin-left: 1rem;
+  }
+
+  .nav__list {
+    gap: 0.5rem;
+  }
+
+  .nav__item > a {
+    padding: 10px 16px;
+    font-size: 0.95rem;
+  }
+
+  .nav__item.has-submenu > a::after {
+    transform: translate(6px, -5px);
+  }
+
+  .nav__item.has-submenu > a {
+    padding-right: 26px;
+  }
+
+  /* Il sottomenu è largo quanto la voce: i testi lunghi vanno a capo */
+  .nav__submenu {
+    width: 100%;
+  }
+
+  .nav__submenu li a,
+  .nav__submenu li a:hover,
+  .nav__submenu li a:focus {
+    padding: 0.5rem;
+    line-height: 1.25;
+  }
+}
+
+/* Dove c'è spazio le voci con sottomenu si allargano, così i testi stanno su una riga */
+@media (min-width: 1200px) {
+  .nav__item.has-submenu {
+    min-width: 150px;
+  }
+
+  .nav__item.has-submenu > a {
+    text-align: center;
+  }
+}
+
+/* Da 1300px c'è posto anche per le voci spagnole più lunghe ("Contacta con nosotros") */
+@media (min-width: 1300px) {
+  .nav__item.has-submenu {
+    min-width: 180px;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1199px) {
+  .header__logo {
+    width: 180px;
+  }
+
+  .nav__item > a,
+  .nav__item--cta .nav__cta {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+
+  .nav__item.has-submenu > a {
+    padding-right: 24px;
+  }
+}
+
+/* Il pulsante demo nel menu mantiene i colori del pulsante anche su mobile */
+.nav__item.nav__item--cta > a.nav__cta,
+.nav__item.nav__item--cta > a.nav__cta:hover,
+.nav__item.nav__item--cta > a.nav__cta:focus {
+  color: rgb(var(--blu));
+  background: rgb(var(--giallo));
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  border-radius: 10px;
+}

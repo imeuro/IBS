@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /process-contact.php
+Disallow: /process-demo.php
+Disallow: /process-job-application.php
+Disallow: /uploads/
+Disallow: /logs/
+Disallow: /tools/
+
+Sitemap: https://www.ibslab.eu/sitemap.xml
