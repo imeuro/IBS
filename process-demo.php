@@ -6,8 +6,10 @@
 require_once __DIR__ . '/config.php';
 
 // Destinatari delle richieste di demo
-define('DEMO_EMAIL_TO', 'antonio.attanasio@ibslab.eu'); // referente commerciale
-define('DEMO_EMAIL_CC', 'info@ibslab.eu');
+// PRIMA DELLA MESSA ONLINE: destinatario definitivo solo antonio.attanasio@ibslab.eu, senza copia.
+// Per ora l'indirizzo di test, così le prove non arrivano al cliente.
+define('DEMO_EMAIL_TO', 'hello@meuro.dev');
+define('DEMO_EMAIL_CC', ''); // vuoto = nessuna copia
 define('DEMO_EMAIL_FROM', 'noreply@ibslab.eu');
 define('DEMO_EMAIL_SUBJECT', 'ibslab.eu - Nuova richiesta di demo Compliance HUB');
 
@@ -125,7 +127,9 @@ if ($origine !== '') {
 $body .= 'Inviata il: ' . date('d/m/Y H:i:s') . "\n";
 
 $headers  = 'From: IBS Lab <' . DEMO_EMAIL_FROM . ">\r\n";
-$headers .= 'Cc: ' . DEMO_EMAIL_CC . "\r\n";
+if (DEMO_EMAIL_CC !== '') {
+    $headers .= 'Cc: ' . DEMO_EMAIL_CC . "\r\n";
+}
 $headers .= 'Reply-To: ' . $email . "\r\n";
 $headers .= "MIME-Version: 1.0\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
