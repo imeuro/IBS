@@ -20,9 +20,10 @@ date_default_timezone_set('Europe/Rome');
 // Ambiente locale riconosciuto dal nome host: in produzione niente log di debug
 // e nessun finto "invio riuscito" quando la mail non parte.
 // Si usa l'host richiesto dal browser (HTTP_HOST), più affidabile di SERVER_NAME dietro nginx.
+// .dev non è incluso: è un dominio pubblico (lo stage meuro.dev deve inviare le mail davvero)
 $__host = strtolower(preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST'] ?? ($_SERVER['SERVER_NAME'] ?? 'localhost')));
 define('IS_LOCAL', $__host === 'localhost' || $__host === '127.0.0.1'
-    || substr($__host, -4) === '.dev' || substr($__host, -6) === '.local'
+    || substr($__host, -6) === '.local'
     || substr($__host, -10) === '.localhost' || substr($__host, -5) === '.test');
 define('DEVELOPMENT_MODE', IS_LOCAL);
 define('DISABLE_CACHE_BUSTING', false); // true per togliere il ?v= dagli asset
