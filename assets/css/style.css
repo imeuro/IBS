@@ -2286,3 +2286,213 @@ section .people-name * {
   text-transform: none;
   border-radius: 10px;
 }
+
+/* =============================
+   Meet Our Team: carosello delle persone
+   ============================= */
+.team-carousel {
+  margin: 2.5rem 0 1rem;
+}
+
+.team-carousel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.section h2.team-carousel__title {
+  font-size: 1.35rem;
+  margin: 0;
+}
+
+.team-carousel__nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.team-carousel__nav[hidden] {
+  display: none;
+}
+
+.team-carousel__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: rgb(var(--giallo));
+  color: rgb(var(--blu));
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.team-carousel__btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.team-carousel__btn:focus-visible {
+  outline: 2px solid rgb(var(--bianco));
+  outline-offset: 2px;
+}
+
+.team-carousel__btn:disabled {
+  background: rgba(var(--bianco), 0.12);
+  color: rgba(var(--bianco), 0.4);
+  cursor: default;
+}
+
+.team-carousel__track {
+  display: flex;
+  align-items: stretch;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0 0 1rem;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.team-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.team-carousel__track:focus-visible {
+  outline: 2px solid rgb(var(--giallo));
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-carousel__track {
+    scroll-behavior: auto;
+  }
+}
+
+.team-card {
+  flex: 0 0 min(280px, 82%);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  background: rgb(var(--dark-blu));
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.team-card__photo {
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgb(var(--blu)) 0%, rgb(var(--light-blu)) 100%);
+}
+
+.team-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-card__initials {
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid rgba(var(--giallo), 0.6);
+  color: rgb(var(--giallo));
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.team-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.1rem 1.25rem 1.25rem;
+}
+
+.section .team-card__body p {
+  margin: 0;
+}
+
+.section .team-card__role {
+  color: rgb(var(--giallo));
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.section h3.team-card__name {
+  margin: 0.35rem 0 0.15rem;
+  font-size: 1.2rem;
+  color: rgb(var(--bianco));
+  text-transform: none;
+}
+
+.section .team-card__role-full {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: rgba(var(--bianco), 0.6);
+}
+
+.section .team-card__body .team-card__bio {
+  margin-top: 0.9rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: rgba(var(--bianco), 0.85);
+}
+
+.team-card__bio.is-clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  overflow: hidden;
+}
+
+.team-card__more {
+  margin-top: 0.5rem;
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: rgb(var(--giallo));
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.team-card__more[hidden] {
+  display: none;
+}
+
+.team-card__linkedin {
+  margin-top: 1rem;
+  color: rgba(var(--bianco), 0.85);
+  line-height: 0;
+}
+
+.team-card__linkedin:hover,
+.team-card__linkedin:focus-visible {
+  color: rgb(var(--giallo));
+}
+
+/* Su schermi larghi tre schede intere e l'inizio della successiva, come invito a scorrere */
+@media (min-width: 900px) {
+  .team-card {
+    flex-basis: clamp(260px, 30%, 330px);
+  }
+}
