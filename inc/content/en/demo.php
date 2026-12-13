@@ -1,7 +1,7 @@
 <?php
 // "Request a demo" page text (English translation of the Italian text from the IBS Lab "Testi completi" document)
 return [
-    'title' => 'Request a Compliance HUB demo',
+    'title' => 'Request a Quality Reporting Hub 360 demo',
     'intro' => 'Fill in the form to arrange a demonstration. If you wish, let us know which regulation or flow you would like to explore.',
     'demo_note' => 'In the demo we will follow a report from data validation through to its outcome, showing where to find exceptions and the history of checks.',
     'required_note' => 'Fields marked with an asterisk are required',
@@ -24,5 +24,5 @@ return [
     'msg_phone' => 'Please provide a phone number so that we can call you back.',
     'msg_privacy' => 'To send your request, you need to accept the personal data processing notice.',
     'msg_error' => 'We were unable to send your request. Please try again or email us at info@ibslab.eu.',
-    'msg_success' => 'Request received. We will be in touch to arrange your Compliance HUB demo.',
+    'msg_success' => 'Request received. We will be in touch to arrange your Quality Reporting Hub 360 demo.',
 ];

@@ -1,11 +1,11 @@
 <?php
-// Textos de la página de producto Compliance HUB: traducción al español del texto italiano (fuente: documento IBS Lab "Testi completi")
+// Textos de la página de producto Quality Reporting Hub 360: traducción al español del texto italiano (fuente: documento IBS Lab "Testi completi")
 return [
-    'title' => 'Compliance HUB para el reporting regulatorio',
+    'title' => 'Quality Reporting Hub 360 para el reporting regulatorio',
     'subtitle' => '¿Conoces el estado de salud de vuestras notificaciones?',
     'intro' => [
-        'Compliance HUB es la plataforma de cumplimiento financiero de IBS Lab para bancos e intermediarios financieros que gestionan notificaciones EMIR, SFTR y MiFIR. Ofrece a los equipos de Compliance y Operations un único entorno para controlar los datos antes del envío, supervisar los flujos, analizar los rechazos y consultar el histórico de las verificaciones.',
-        'Cuando los datos proceden de varios sistemas, reconstruir el origen de un error puede requerir verificaciones en distintas fuentes. Compliance HUB conecta los controles, las notificaciones y sus resultados, de modo que el equipo puede saber qué flujos requieren atención y dónde intervenir.',
+        'Quality Reporting Hub 360 (QRH360) es la plataforma de cumplimiento financiero de IBS Lab para bancos e intermediarios financieros que gestionan notificaciones EMIR, SFTR y MiFIR. Ofrece a los equipos de Compliance y Operations un único entorno para controlar los datos antes del envío, supervisar los flujos, analizar los rechazos y consultar el histórico de las verificaciones.',
+        'Cuando los datos proceden de varios sistemas, reconstruir el origen de un error puede requerir verificaciones en distintas fuentes. Quality Reporting Hub 360 conecta los controles, las notificaciones y sus resultados, de modo que el equipo puede saber qué flujos requieren atención y dónde intervenir.',
     ],
     'cta' => 'Solicita una demo',
 
@@ -31,7 +31,7 @@ return [
     ],
 
     'health_title' => 'Una vista del estado de salud del reporting',
-    'health_text' => '¿Qué flujos se han procesado? ¿Qué anomalías siguen abiertas? ¿En qué notificaciones hay que intervenir? Compliance HUB permite consultar esta información en el mismo entorno. IBS Lab acompaña a la entidad en la lectura de los resultados para distinguir los episodios aislados de los problemas recurrentes y decidir dónde intervenir.',
+    'health_text' => '¿Qué flujos se han procesado? ¿Qué anomalías siguen abiertas? ¿En qué notificaciones hay que intervenir? Quality Reporting Hub 360 permite consultar esta información en el mismo entorno. IBS Lab acompaña a la entidad en la lectura de los resultados para distinguir los episodios aislados de los problemas recurrentes y decidir dónde intervenir.',
     'steps_title' => 'El flujo de control en cuatro fases',
     'steps' => [
         ['title' => 'Pre-matching y validación', 'text' => 'Identificación de datos incompletos o incoherentes antes del envío.'],
@@ -46,11 +46,11 @@ return [
         ['file' => 'schermata-3-esito', 'title' => 'Resultado e histórico', 'text' => 'Tras la corrección y el envío, el equipo consulta el resultado recibido y encuentra en el histórico el control que había detectado el problema.'],
     ],
     'screen_label' => 'Pantalla',
-    'screen_note' => 'Pantalla de Compliance HUB con datos de demostración',
+    'screen_note' => 'Pantalla de Quality Reporting Hub 360 con datos de demostración',
 
     'offer_title' => 'Plataforma, soporte operativo y control de calidad',
     'offer' => [
-        ['title' => 'Compliance HUB', 'text' => 'La plataforma reúne los flujos y los resultados del reporting, aplica las reglas de validación configuradas y permite consultar el histórico de los controles.'],
+        ['title' => 'Quality Reporting Hub 360', 'text' => 'La plataforma reúne los flujos y los resultados del reporting, aplica las reglas de validación configuradas y permite consultar el histórico de los controles.'],
         ['title' => 'Soporte operativo', 'text' => 'Acompañamos a Compliance y Operations en el análisis de los flujos, en la gestión de las anomalías y en la traducción de las actualizaciones normativas en controles operativos.'],
         ['title' => 'Control de calidad del dato', 'text' => 'Analizamos las notificaciones transmitidas y los resultados recibidos para identificar errores recurrentes, verificar la eficacia de los controles y definir las prioridades de intervención.'],
     ],
@@ -70,7 +70,7 @@ return [
 
     'faq_title' => 'Preguntas frecuentes',
     'faq' => [
-        ['q' => '¿Cómo funciona Compliance HUB?', 'a' => 'Reúne controles, anomalías y resultados, y permite seguir el recorrido de una notificación.'],
+        ['q' => '¿Cómo funciona Quality Reporting Hub 360?', 'a' => 'Reúne controles, anomalías y resultados, y permite seguir el recorrido de una notificación.'],
         ['q' => '¿Cómo se integra con nuestros sistemas?', 'a' => 'Partimos de los sistemas de origen y de los flujos en uso para definir las interfaces, los datos que hay que obtener y los controles que hay que configurar.'],
         ['q' => '¿Podemos empezar con un solo flujo?', 'a' => 'En la fase de análisis definimos juntos el alcance inicial, empezando por el flujo prioritario.'],
         ['q' => '¿Qué soporte ofrece IBS Lab tras la puesta en marcha?', 'a' => 'El acompañamiento puede incluir el análisis de las anomalías, las verificaciones periódicas y la actualización de los controles, según el servicio acordado.'],

@@ -43,17 +43,24 @@ $initials = function ($name) {
     $hasPhoto = is_file(ROOT_PATH . '/assets/img/' . $photoFile);
 ?>
           <li class="team-card">
-            <div class="team-card__photo">
+            <div class="team-card__photo<?php echo $hasPhoto ? ' has-photo' : ''; ?>">
 <?php if ($hasPhoto): ?>
-              <img src="<?php echo IMAGES_PATH . '/' . $photoFile; ?>" alt="<?php echo e($p['name']); ?>" width="640" height="480" loading="lazy" decoding="async">
+              <img class="team-card__img" src="<?php echo IMAGES_PATH . '/' . $photoFile; ?>" alt="<?php echo e($p['name']); ?>" width="640" height="480" loading="lazy" decoding="async">
 <?php else: ?>
               <span class="team-card__initials" aria-hidden="true"><?php echo e($initials($p['name'])); ?></span>
 <?php endif; ?>
             </div>
             <div class="team-card__body">
-              <p class="team-card__role"><?php echo e($p['role']); ?></p>
-              <h3 class="team-card__name"><?php echo e($p['name']); ?></h3>
-              <p class="team-card__role-full"><?php echo e($p['role_full']); ?></p>
+              <div class="team-card__head">
+<?php if ($hasPhoto): ?>
+                <span class="team-card__initials team-card__badge" aria-hidden="true"><?php echo e($initials($p['name'])); ?></span>
+<?php endif; ?>
+                <div class="team-card__id">
+                  <p class="team-card__role"><?php echo e($p['role']); ?></p>
+                  <h3 class="team-card__name"><?php echo e($p['name']); ?></h3>
+                  <p class="team-card__role-full"><?php echo e($p['role_full']); ?></p>
+                </div>
+              </div>
 <?php if ($bio !== ''): ?>
               <p class="team-card__bio" id="bio-<?php echo e($key); ?>"><?php echo e($bio); ?></p>
               <button type="button" class="team-card__more" aria-expanded="false" aria-controls="bio-<?php echo e($key); ?>"

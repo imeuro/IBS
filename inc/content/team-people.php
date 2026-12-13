@@ -3,8 +3,8 @@
  * Persone del team: dati comuni alle tre lingue.
  * Le bio tradotte sono in inc/content/{lang}/team.php, con la stessa chiave.
  *
- * Foto: basta caricare assets/img/people/{chiave}.webp (formato 4:3, almeno 640x480).
- * Finché il file non c'è, la scheda mostra le iniziali.
+ * Foto: basta caricare assets/img/people/{chiave}.webp in formato 4:3 (640x480), testa e spalle.
+ * Fa da sfondo alla scheda con il tondo delle iniziali sopra; senza foto resta solo il tondo.
  */
 return [
     // I profili LinkedIn sono ancora in aggiornamento: si accendono quando IBS Lab conferma
@@ -45,7 +45,7 @@ return [
             'name' => 'Valentina Attanasio',
             'role' => 'CMO',
             'role_full' => 'Chief Marketing Officer',
-            'linkedin' => '',
+            'linkedin' => 'https://www.linkedin.com/in/valentina-attanasio/',
         ],
     ],
 ];

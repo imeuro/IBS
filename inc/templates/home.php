@@ -1,6 +1,6 @@
 <?php
 /**
- * Home: apre con il prodotto Compliance HUB.
+ * Home: apre con il prodotto Quality Reporting Hub 360.
  * Variabili attese: $lang. Testi in inc/content/{lang}/home.php
  */
 $pageKey = 'home';

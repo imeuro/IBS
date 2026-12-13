@@ -1,6 +1,6 @@
 <?php
 /**
- * Pagina prodotto Compliance HUB.
+ * Pagina prodotto Quality Reporting Hub 360.
  * Variabili attese: $lang. Testi in inc/content/{lang}/compliance.php
  */
 $pageKey = 'compliance';

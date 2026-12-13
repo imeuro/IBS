@@ -1,7 +1,7 @@
 <?php
 // Testi della pagina "Richiedi una demo" (fonte: documento IBS Lab "Testi completi")
 return [
-    'title' => 'Richiedi una demo di Compliance HUB',
+    'title' => 'Richiedi una demo di Quality Reporting Hub 360',
     'intro' => 'Compila il modulo per concordare una dimostrazione. Se vuoi, indicaci quale normativa o flusso desideri approfondire.',
     'demo_note' => 'Nella demo seguiremo una segnalazione dalla validazione dei dati agli esiti, mostrando dove trovare le anomalie e lo storico delle verifiche.',
     'required_note' => 'I campi contrassegnati da asterisco sono obbligatori',
@@ -24,5 +24,5 @@ return [
     'msg_phone' => 'Indica un numero di telefono per essere richiamato.',
     'msg_privacy' => 'Per inviare la richiesta è necessario accettare l’informativa sul trattamento dei dati personali.',
     'msg_error' => 'Non siamo riusciti a inviare la richiesta. Riprova oppure scrivici a info@ibslab.eu.',
-    'msg_success' => 'Richiesta ricevuta. Ti contatteremo per concordare la demo di Compliance HUB.',
+    'msg_success' => 'Richiesta ricevuta. Ti contatteremo per concordare la demo di Quality Reporting Hub 360.',
 ];

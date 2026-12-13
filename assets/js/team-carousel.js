@@ -70,13 +70,61 @@ if (carousel) {
     });
   };
 
-  carousel.querySelectorAll('.team-card__more').forEach((btn) => {
+  // Apertura e chiusura graduali: anima l'altezza tra la bio accorciata e quella intera
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const DURATION = 450;
+  let animating = false;
+  const animateBios = (bios, open, done) => {
+    if (reduceMotion.matches) {
+      bios.forEach((bio) => bio.classList.toggle('is-clamped', !open));
+      done();
+      return;
+    }
+    const from = bios.map((bio) => bio.getBoundingClientRect().height);
+    // misura l'altezza d'arrivo
+    bios.forEach((bio) => bio.classList.toggle('is-clamped', !open));
+    const to = bios.map((bio) => bio.getBoundingClientRect().height);
+    // durante la chiusura il testo resta intero e viene tagliato dall'altezza;
+    // i puntini di sospensione tornano solo alla fine
+    if (!open) bios.forEach((bio) => bio.classList.remove('is-clamped'));
+    animating = true;
+    bios.forEach((bio, i) => {
+      bio.style.overflow = 'hidden';
+      bio.style.height = from[i] + 'px';
+    });
+    void carousel.offsetHeight;
+    bios.forEach((bio, i) => {
+      bio.style.transition = `height ${DURATION}ms ease`;
+      bio.style.height = to[i] + 'px';
+    });
+    setTimeout(() => {
+      bios.forEach((bio) => {
+        bio.style.transition = bio.style.height = bio.style.overflow = '';
+        bio.classList.toggle('is-clamped', !open);
+      });
+      animating = false;
+      done();
+    }, DURATION + 30);
+  };
+
+  // "Leggi tutto" apre (e chiude) le bio di tutte le schede insieme,
+  // così le schede restano alla stessa altezza senza vuoti
+  const moreButtons = [...carousel.querySelectorAll('.team-card__more')];
+  moreButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const bio = document.getElementById(btn.getAttribute('aria-controls'));
+      if (animating) return;
       const open = btn.getAttribute('aria-expanded') !== 'true';
-      btn.setAttribute('aria-expanded', String(open));
-      bio.classList.toggle('is-clamped', !open);
-      btn.textContent = open ? btn.dataset.less : btn.dataset.more;
+      moreButtons.forEach((b) => {
+        b.setAttribute('aria-expanded', String(open));
+        b.textContent = open ? b.dataset.less : b.dataset.more;
+      });
+      const bios = moreButtons.map((b) => document.getElementById(b.getAttribute('aria-controls')));
+      animateBios(bios, open, () => {
+        if (open) return;
+        // dopo la chiusura riporta in vista la scheda se è finita sopra lo schermo
+        const card = btn.closest('.team-card');
+        if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
     });
   });
 

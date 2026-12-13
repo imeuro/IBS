@@ -24,18 +24,18 @@ $GLOBALS['SITE_PAGES'] = [
             'es' => 'Software para el cumplimiento financiero | IBS Lab',
         ],
         'description' => [
-            'it' => 'Scopri Compliance HUB, la piattaforma per controllare i dati, monitorare le segnalazioni e gestire le anomalie del reporting regolamentare.',
-            'en' => 'Discover Compliance HUB, the platform to check data, monitor reports and manage regulatory reporting anomalies.',
-            'es' => 'Descubre Compliance HUB, la plataforma para controlar los datos, supervisar las notificaciones y gestionar las anomalías del reporting regulatorio.',
+            'it' => 'Scopri Quality Reporting Hub 360, la piattaforma per controllare i dati, monitorare le segnalazioni e gestire le anomalie del reporting regolamentare.',
+            'en' => 'Discover Quality Reporting Hub 360, the platform to check data, monitor reports and manage regulatory reporting anomalies.',
+            'es' => 'Descubre Quality Reporting Hub 360, la plataforma para controlar los datos, supervisar las notificaciones y gestionar las anomalías del reporting regulatorio.',
         ],
         'priority' => '1.0',
     ],
     'compliance' => [
         'slug' => ['it' => 'compliance-finanziaria', 'en' => 'financial-compliance', 'es' => 'cumplimiento-financiero'],
         'title' => [
-            'it' => 'Compliance HUB per la compliance finanziaria | IBS Lab',
-            'en' => 'Compliance HUB for financial compliance | IBS Lab',
-            'es' => 'Compliance HUB para el cumplimiento financiero | IBS Lab',
+            'it' => 'Quality Reporting Hub 360 per la compliance finanziaria | IBS Lab',
+            'en' => 'Quality Reporting Hub 360 for financial compliance | IBS Lab',
+            'es' => 'Quality Reporting Hub 360 para el cumplimiento financiero | IBS Lab',
         ],
         'description' => [
             'it' => 'Monitora le segnalazioni EMIR, SFTR e MiFIR, controlla i dati e gestisci le anomalie in un unico ambiente. Richiedi una demo.',
@@ -47,9 +47,9 @@ $GLOBALS['SITE_PAGES'] = [
     'demo' => [
         'slug' => ['it' => 'richiedi-demo', 'en' => 'request-demo', 'es' => 'solicitar-demo'],
         'title' => [
-            'it' => 'Richiedi una demo di Compliance HUB | IBS Lab',
-            'en' => 'Request a Compliance HUB demo | IBS Lab',
-            'es' => 'Solicita una demo de Compliance HUB | IBS Lab',
+            'it' => 'Richiedi una demo di Quality Reporting Hub 360 | IBS Lab',
+            'en' => 'Request a Quality Reporting Hub 360 demo | IBS Lab',
+            'es' => 'Solicita una demo de Quality Reporting Hub 360 | IBS Lab',
         ],
         'description' => [
             'it' => 'Scopri come seguire una segnalazione dalla validazione agli esiti e approfondisci il flusso che interessa al tuo istituto.',
@@ -122,9 +122,9 @@ $GLOBALS['SITE_PAGES'] = [
             'es' => 'Contacto | IBS Lab',
         ],
         'description' => [
-            'it' => 'Contatta IBS Lab per informazioni su Compliance HUB, reporting regolamentare e servizi PLM e POG.',
-            'en' => 'Contact IBS Lab for information on Compliance HUB, regulatory reporting and PLM and POG services.',
-            'es' => 'Contacta con IBS Lab para obtener información sobre Compliance HUB, reporting regulatorio y servicios PLM y POG.',
+            'it' => 'Contatta IBS Lab per informazioni su Quality Reporting Hub 360, reporting regolamentare e servizi PLM e POG.',
+            'en' => 'Contact IBS Lab for information on Quality Reporting Hub 360, regulatory reporting and PLM and POG services.',
+            'es' => 'Contacta con IBS Lab para obtener información sobre Quality Reporting Hub 360, reporting regulatorio y servicios PLM y POG.',
         ],
         'priority' => '0.6',
     ],

@@ -1,6 +1,6 @@
 <?php
 /**
- * Riceve le richieste di demo di Compliance HUB e le inoltra al referente commerciale.
+ * Riceve le richieste di demo di Quality Reporting Hub 360 e le inoltra al referente commerciale.
  * Risponde sempre in JSON: success true solo se la mail è stata consegnata al server di posta.
  */
 require_once __DIR__ . '/config.php';
@@ -11,7 +11,7 @@ require_once __DIR__ . '/config.php';
 define('DEMO_EMAIL_TO', 'hello@meuro.dev');
 define('DEMO_EMAIL_CC', ''); // vuoto = nessuna copia
 define('DEMO_EMAIL_FROM', 'noreply@ibslab.eu');
-define('DEMO_EMAIL_SUBJECT', 'ibslab.eu - Nuova richiesta di demo Compliance HUB');
+define('DEMO_EMAIL_SUBJECT', 'ibslab.eu - Nuova richiesta di demo Quality Reporting Hub 360');
 
 header('Content-Type: application/json; charset=UTF-8');
 
@@ -19,9 +19,9 @@ $lang = isset($_POST['lang']) && in_array($_POST['lang'], SITE_LANGS, true) ? $_
 
 $messages = [
     'success' => [
-        'it' => 'Richiesta ricevuta. Ti contatteremo per concordare la demo di Compliance HUB.',
-        'en' => 'Request received. We will contact you to arrange your Compliance HUB demo.',
-        'es' => 'Solicitud recibida. Nos pondremos en contacto contigo para concertar la demo de Compliance HUB.',
+        'it' => 'Richiesta ricevuta. Ti contatteremo per concordare la demo di Quality Reporting Hub 360.',
+        'en' => 'Request received. We will contact you to arrange your Quality Reporting Hub 360 demo.',
+        'es' => 'Solicitud recibida. Nos pondremos en contacto contigo para concertar la demo de Quality Reporting Hub 360.',
     ],
     'local_success' => [
         'it' => 'Richiesta ricevuta (ambiente locale: mail salvata in logs/demo-requests.log).',
@@ -111,7 +111,7 @@ if (!$privacy) {
 
 $langNames = ['it' => 'italiano', 'en' => 'inglese', 'es' => 'spagnolo'];
 
-$body  = "NUOVA RICHIESTA DI DEMO - COMPLIANCE HUB\n";
+$body  = "NUOVA RICHIESTA DI DEMO - QUALITY REPORTING HUB 360\n";
 $body .= "========================================\n\n";
 $body .= "Nome e cognome: $nome\n";
 $body .= "Azienda: $azienda\n";

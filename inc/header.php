@@ -12,7 +12,7 @@ $headerLabels = [
         'menu_open' => 'Apri menu di navigazione',
         'menu' => 'Menu',
         'close' => 'Chiudi',
-        'compliance' => 'Compliance HUB',
+        'compliance' => 'QRH360',
         'plm' => 'PLM / POG',
         'about' => 'Chi siamo',
         'team' => 'Meet Our Team',
@@ -27,7 +27,7 @@ $headerLabels = [
         'menu_open' => 'Open navigation menu',
         'menu' => 'Menu',
         'close' => 'Close',
-        'compliance' => 'Compliance HUB',
+        'compliance' => 'QRH360',
         'plm' => 'PLM / POG',
         'about' => 'About us',
         'team' => 'Meet Our Team',
@@ -42,7 +42,7 @@ $headerLabels = [
         'menu_open' => 'Abrir menú de navegación',
         'menu' => 'Menú',
         'close' => 'Cerrar',
-        'compliance' => 'Compliance HUB',
+        'compliance' => 'QRH360',
         'plm' => 'PLM / POG',
         'about' => 'Quiénes somos',
         'team' => 'Meet Our Team',
@@ -61,8 +61,9 @@ $languages = [
 ];
 
 $current = $GLOBALS['CURRENT_PAGE'];
-$navLink = function ($key, $label) use ($current) {
+$navLink = function ($key, $label, $title = '') use ($current) {
     $attr = $key === $current ? ' aria-current="page"' : '';
+    if ($title !== '') $attr .= ' title="' . e($title) . '" aria-label="' . e($title) . '"';
     return '<a href="' . e(page_url($key)) . '"' . $attr . '>' . e($label) . '</a>';
 };
 ?>
@@ -86,7 +87,7 @@ $navLink = function ($key, $label) use ($current) {
 
       <nav class="header__nav" aria-label="<?php echo e($t['nav']); ?>">
         <ul class="nav__list">
-          <li class="nav__item"><?php echo $navLink('compliance', $t['compliance']); ?></li>
+          <li class="nav__item"><?php echo $navLink('compliance', $t['compliance'], 'Quality Reporting Hub 360'); ?></li>
           <li class="nav__item"><?php echo $navLink('plm-pog', $t['plm']); ?></li>
           <li class="nav__item has-submenu">
             <a href="#chi-siamo"><?php echo e($t['about']); ?></a>

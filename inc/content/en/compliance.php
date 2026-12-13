@@ -1,11 +1,11 @@
 <?php
-// Compliance HUB product page text (English translation of the Italian text from the IBS Lab "Testi completi" document)
+// Quality Reporting Hub 360 product page text (English translation of the Italian text from the IBS Lab "Testi completi" document)
 return [
-    'title' => 'Compliance HUB for regulatory reporting',
+    'title' => 'Quality Reporting Hub 360 for regulatory reporting',
     'subtitle' => 'Do you know the health of your regulatory reports?',
     'intro' => [
-        'Compliance HUB is IBS Lab’s financial compliance platform for banks and financial intermediaries handling EMIR, SFTR and MiFIR reporting. It gives Compliance and Operations teams a single environment in which to check data before submission, monitor flows, analyse rejections and consult the history of checks.',
-        'When data comes from several systems, tracing the source of an error can mean checking a number of different sources. Compliance HUB links checks, reports and their outcomes, so the team can see which flows need attention and where to step in.',
+        'Quality Reporting Hub 360 (QRH360) is IBS Lab’s financial compliance platform for banks and financial intermediaries handling EMIR, SFTR and MiFIR reporting. It gives Compliance and Operations teams a single environment in which to check data before submission, monitor flows, analyse rejections and consult the history of checks.',
+        'When data comes from several systems, tracing the source of an error can mean checking a number of different sources. Quality Reporting Hub 360 links checks, reports and their outcomes, so the team can see which flows need attention and where to step in.',
     ],
     'cta' => 'Request a demo',
 
@@ -31,7 +31,7 @@ return [
     ],
 
     'health_title' => 'A view of the health of your reporting',
-    'health_text' => 'Which flows have been processed? Which exceptions are still open? Which reports need action? Compliance HUB makes this information available in the same environment. IBS Lab supports the bank in interpreting the results to distinguish one-off incidents from recurring issues and decide where to take action.',
+    'health_text' => 'Which flows have been processed? Which exceptions are still open? Which reports need action? Quality Reporting Hub 360 makes this information available in the same environment. IBS Lab supports the bank in interpreting the results to distinguish one-off incidents from recurring issues and decide where to take action.',
     'steps_title' => 'The control flow in four stages',
     'steps' => [
         ['title' => 'Pre-matching and validation', 'text' => 'Identification of incomplete or inconsistent data before submission.'],
@@ -46,11 +46,11 @@ return [
         ['file' => 'schermata-3-esito', 'title' => 'Outcome and history', 'text' => 'After correction and submission, the team reviews the outcome received and finds in the history the check that had flagged the issue.'],
     ],
     'screen_label' => 'Screen',
-    'screen_note' => 'Compliance HUB screen with sample data',
+    'screen_note' => 'Quality Reporting Hub 360 screen with sample data',
 
     'offer_title' => 'Platform, operational support and quality control',
     'offer' => [
-        ['title' => 'Compliance HUB', 'text' => 'The platform brings together reporting flows and outcomes, applies the configured validation rules and makes the history of checks available for consultation.'],
+        ['title' => 'Quality Reporting Hub 360', 'text' => 'The platform brings together reporting flows and outcomes, applies the configured validation rules and makes the history of checks available for consultation.'],
         ['title' => 'Operational support', 'text' => 'We work alongside Compliance and Operations to analyse flows, manage exceptions and translate regulatory updates into operational checks.'],
         ['title' => 'Data quality control', 'text' => 'We analyse submitted reports and the outcomes received to identify recurring errors, assess the effectiveness of checks and set remediation priorities.'],
     ],
@@ -70,7 +70,7 @@ return [
 
     'faq_title' => 'Frequently asked questions',
     'faq' => [
-        ['q' => 'How does Compliance HUB work?', 'a' => 'It brings together checks, exceptions and outcomes, allowing you to follow the path of a report.'],
+        ['q' => 'How does Quality Reporting Hub 360 work?', 'a' => 'It brings together checks, exceptions and outcomes, allowing you to follow the path of a report.'],
         ['q' => 'How does it integrate with our systems?', 'a' => 'We start from your source systems and existing flows to define interfaces, the data to be captured and the checks to be configured.'],
         ['q' => 'Can we start with a single flow?', 'a' => 'During the analysis phase we agree the initial scope together, starting from the priority flow.'],
         ['q' => 'What support does IBS Lab provide after go-live?', 'a' => 'Support may include exception analysis, periodic reviews and updates to checks, according to the agreed service.'],
