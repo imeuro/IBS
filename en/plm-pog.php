@@ -33,7 +33,7 @@
             <a href="https://korelabs.co/" target="_blank" rel="noopener noreferrer" title="Visita il sito di Kore Labs"><img src="<?php echo IMAGES_PATH; ?>/kore_logo.svg" alt="Logo Kore Labs - Partner tecnologico" class="section__partner-logo" width="150" height="60" loading="lazy" decoding="async"></a>
             
             <div>
-              <p>We support banks and intermediaries in product lifecycle management and in <strong>Product Oversight and Governance</strong> processes. We assist with configuration and migration to <strong><a href="https://korelabs.co/kore-prm/" target="_blank" rel="noopener noreferrer" title="KorePRM - Product Lifecycle Management">KorePRM®</a></strong> to centralise data, documents and decisions.</p>
+              <p>We support banks and intermediaries in product lifecycle management and in <strong>Product Oversight and Governance</strong> processes. We assist with configuration and migration to <strong><a href="https://www.korelabs.co/prm" target="_blank" rel="noopener noreferrer" title="KorePRM - Product Lifecycle Management">KorePRM®</a></strong> to centralise data, documents and decisions.</p>
               <p>We are a <strong>reference partner of <a href="https://korelabs.co/" target="_blank" rel="noopener noreferrer" title="Kore Labs - Product Lifecycle Management">KORE Labs</a></strong> and experts in the KorePRM® platform for Product Lifecycle Management.</p>
             </div>
         </div>
