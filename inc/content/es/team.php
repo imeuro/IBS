@@ -1,6 +1,6 @@
 <?php
 /**
- * Testi della pagina Meet Our Team (spagnolo). Bio tradotte dall'inglese inviato da IBS Lab.
+ * Testi della pagina Meet Our Team (spagnolo). Bio fornite da IBS Lab nelle tre lingue.
  */
 return [
     'title' => 'Meet Our Team',
@@ -8,18 +8,35 @@ return [
     'about_html' => 'Somos un <strong>equipo de expertos tecnólogos de servicios financieros</strong>, con una comprobada experiencia en escalar recursos y llevar a término con éxito los proyectos en los escenarios más complejos. Tenemos un <strong>profundo conocimiento del sector de los servicios financieros y una amplia red</strong> en toda Europa.',
 
     'carousel_title' => 'Equipo directivo',
-    'prev' => 'Perfiles anteriores',
-    'next' => 'Perfiles siguientes',
     'more' => 'Leer más',
     'less' => 'Mostrar menos',
     'linkedin' => 'Perfil de LinkedIn de',
 
+    // Bio fornite da IBS Lab: un elemento per paragrafo
     'bios' => [
-        'antonio-attanasio' => 'Sales Director con más de 30 años de experiencia en estrategia comercial, desarrollo de negocio y crecimiento de los ingresos. Amplia experiencia en dirección comercial, gestión estratégica de clientes, expansión a nuevos mercados y negociaciones. Ha liderado equipos de ventas de alto rendimiento, ha construido relaciones duraderas con los clientes y ha identificado nuevas oportunidades de negocio. Orientado a resultados, combina visión estratégica con la capacidad de convertir los objetivos de la empresa en un éxito comercial sostenible.',
-        'daniela-connizzoli' => 'HR Manager con más de 10 años de experiencia en estrategia de recursos humanos y desarrollo organizativo. Amplia experiencia en selección de talento, gestión y desarrollo de personas y formación. Ha liderado proyectos de RR. HH., creando equipos de alto rendimiento y alineando las políticas de personas con los objetivos de negocio. Se dedica a construir una cultura organizativa sólida, a potenciar el capital humano y a apoyar el crecimiento de la empresa con políticas de personas eficaces.',
-        'emanuele-bonalumi' => 'Senior Technical Analyst con más de 20 años de experiencia en análisis técnico, optimización de sistemas y gestión de soluciones IT. Amplia experiencia en el análisis de requisitos técnicos complejos, el diseño y la implantación de soluciones eficaces y la mejora de procesos. Gestiona proyectos complejos, resuelve incidencias críticas y colabora con equipos de distintas áreas para lograr resultados técnicos de calidad. Analítico y orientado a soluciones, con un fuerte enfoque en la innovación, la eficiencia operativa y la mejora continua.',
-        'alessandro-di-ielsi' => 'Software Architect Manager con más de 20 años de experiencia en arquitectura de software, estrategia tecnológica y diseño de soluciones. Amplia experiencia en la definición de arquitecturas robustas, escalables y de alto rendimiento, la supervisión del ciclo de desarrollo de software y la dirección de iniciativas tecnológicas complejas. Sólida trayectoria en gobierno de la arquitectura, soluciones cloud, integración de sistemas y tecnologías emergentes. Lidera equipos técnicos, ejerce de mentor para los desarrolladores y convierte los requisitos de negocio en soluciones tecnológicas innovadoras y sostenibles. Combina visión estratégica y un profundo conocimiento técnico para impulsar la transformación digital, la excelencia en ingeniería y el valor a largo plazo para la empresa.',
-        'claudio-appio' => 'Senior Technical Analyst con más de 30 años de experiencia práctica en entornos IT, resolución de problemas técnicos y gestión de sistemas complejos. Profundo conocimiento de soluciones de software, infraestructuras, integración de sistemas y optimización de procesos técnicos. Gran capacidad para analizar y resolver problemas técnicos complejos, evaluar los requisitos de los sistemas y convertir desafíos difíciles en soluciones fiables, eficientes y sostenibles. Aporta un amplio bagaje técnico, un enfoque pragmático de la innovación y una notable capacidad de análisis, desarrollados en décadas de trabajo en entornos tecnológicos exigentes y en constante evolución.',
-        'valentina-attanasio' => 'Estratega de marketing y comunicación, con formación en relaciones públicas y comunicación empresarial y experiencia en posicionamiento de marca, estrategia digital y gestión de redes sociales. Desarrolla estrategias de comunicación para empresas, profesionales independientes y organismos públicos: desde la definición del público y los mensajes clave hasta la elección de los canales y formatos adecuados. Experiencia práctica en planificación editorial, copywriting y producción de contenidos digitales, con el objetivo de convertir los objetivos de negocio en mensajes claros y un tono de voz coherente. Aporta un enfoque estratégico y práctico para reforzar la visibilidad de la marca, construir relaciones con el público e impulsar el desarrollo del negocio.',
+        'antonio-attanasio' => [
+            'Director Comercial con más de 30 años de experiencia en la definición de estrategias comerciales, el desarrollo de negocio y el crecimiento de los ingresos. Cuenta con sólidas competencias en la gestión de clientes estratégicos, la expansión hacia nuevos mercados y la conducción de negociaciones complejas.',
+            'A lo largo de su trayectoria profesional, ha liderado equipos comerciales de alto rendimiento, consolidado relaciones duraderas con los clientes y desarrollado nuevas oportunidades de negocio. Combina visión estratégica, capacidad de liderazgo y orientación a resultados para transformar los objetivos empresariales en un crecimiento comercial sostenible y duradero.',
+        ],
+        'daniela-connizzoli' => [
+            'Responsable de Recursos Humanos y CFO con más de 10 años de experiencia en la gestión de recursos humanos, el desarrollo organizativo y la gestión económico-financiera. Cuenta con sólidas competencias en la búsqueda y selección de personal, la formación y el desarrollo de equipos.',
+            'A lo largo de su trayectoria profesional, ha liderado proyectos de recursos humanos, desarrollado equipos de alto rendimiento y definido políticas de compromiso del personal alineadas con los objetivos empresariales. Combina visión estratégica y competencias de gestión para potenciar el capital humano, consolidar la cultura corporativa e impulsar un crecimiento económico y organizativo duradero.',
+        ],
+        'emanuele-bonalumi' => [
+            'Analista Técnico Senior con más de 20 años de experiencia en análisis técnico, optimización de sistemas y gestión de soluciones informáticas. Cuenta con sólidas competencias en el análisis de requisitos complejos, el diseño e implementación de soluciones tecnológicas y la optimización de procesos.',
+            'A lo largo de su trayectoria profesional, ha gestionado proyectos complejos, abordado desafíos técnicos críticos y colaborado con equipos multidisciplinares. Combina capacidad analítica y orientación a la resolución de problemas, con especial atención a la innovación tecnológica, la eficiencia operativa y la mejora continua.',
+        ],
+        'alessandro-di-ielsi' => [
+            'Responsable de Arquitectura de Software con más de 20 años de experiencia en arquitectura de software, definición de estrategias tecnológicas y diseño de soluciones informáticas. Cuenta con sólidas competencias en gobernanza de la arquitectura, desarrollo de soluciones en la nube, integración de sistemas y adopción de tecnologías emergentes.',
+            'A lo largo de su trayectoria profesional, ha liderado equipos técnicos y proyectos complejos, diseñando arquitecturas escalables y de alto rendimiento. Combina visión estratégica y competencia técnica para transformar las necesidades empresariales en soluciones innovadoras y sostenibles que impulsan la transformación digital.',
+        ],
+        'claudio-appio' => [
+            'Analista Técnico Senior con más de 30 años de experiencia en la gestión de sistemas informáticos complejos y la resolución de incidencias técnicas críticas. Cuenta con sólidas competencias en software e infraestructuras tecnológicas, integración de sistemas y optimización de procesos tecnológicos.',
+            'A lo largo de su trayectoria profesional, ha adquirido un profundo conocimiento de los requisitos de los sistemas, desarrollando soluciones fiables, eficientes y sostenibles. Combina capacidad analítica y competencia técnica con un enfoque pragmático de la innovación, consolidado en entornos tecnológicos complejos y en constante evolución.',
+        ],
+        'valentina-attanasio' => [
+            'Responsable de Marketing y Comunicación con formación en Relaciones Públicas y Comunicación Corporativa. Cuenta con sólidas competencias en posicionamiento de marca, definición de estrategias digitales y gestión de redes sociales.',
+            'A lo largo de su trayectoria profesional, ha desarrollado estrategias de comunicación para empresas, profesionales y entidades públicas, combinando la planificación editorial con la redacción publicitaria y la creación de contenidos digitales. Combina visión estratégica y capacidad operativa para reforzar la identidad de marca, consolidar las relaciones con el público e impulsar el desarrollo del negocio.',
+        ],
     ],
 ];

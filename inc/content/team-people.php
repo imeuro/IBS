@@ -7,8 +7,7 @@
  * Fa da sfondo alla scheda con il tondo delle iniziali sopra; senza foto resta solo il tondo.
  */
 return [
-    // I profili LinkedIn sono ancora in aggiornamento: si accendono quando IBS Lab conferma
-    'show_linkedin' => false,
+    'show_linkedin' => true,
 
     'people' => [
         'antonio-attanasio' => [

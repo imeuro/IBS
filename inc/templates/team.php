@@ -1,6 +1,6 @@
 <?php
 /**
- * Pagina Meet Our Team: introduzione e carosello delle persone.
+ * Pagina Meet Our Team: introduzione e schede delle persone (griglia 3+3).
  * Variabili attese: $lang. Testi in inc/content/{lang}/team.php, persone in inc/content/team-people.php
  */
 $pageKey = 'team';
@@ -23,22 +23,12 @@ $initials = function ($name) {
 
       <p class="section__lead"><?php echo e($c['intro']); ?></p>
 
-      <div class="team-carousel" role="region" aria-roledescription="carousel" aria-labelledby="team-carousel-title">
-        <div class="team-carousel__head">
-          <h2 id="team-carousel-title" class="team-carousel__title"><?php echo e($c['carousel_title']); ?></h2>
-          <div class="team-carousel__nav">
-            <button type="button" class="team-carousel__btn" data-dir="-1" aria-controls="team-track" aria-label="<?php echo e($c['prev']); ?>" disabled>
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <button type="button" class="team-carousel__btn" data-dir="1" aria-controls="team-track" aria-label="<?php echo e($c['next']); ?>">
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>
-        </div>
+      <div class="team-grid">
+        <h2 class="team-grid__title"><?php echo e($c['carousel_title']); ?></h2>
 
-        <ul id="team-track" class="team-carousel__track" tabindex="0" aria-label="<?php echo e($c['carousel_title']); ?>">
+        <ul class="team-grid__list">
 <?php foreach ($team['people'] as $key => $p):
-    $bio = $c['bios'][$key] ?? '';
+    $bio = $c['bios'][$key] ?? [];
     $photoFile = 'people/' . $key . '.webp';
     $hasPhoto = is_file(ROOT_PATH . '/assets/img/' . $photoFile);
 ?>
@@ -61,16 +51,24 @@ $initials = function ($name) {
                   <p class="team-card__role-full"><?php echo e($p['role_full']); ?></p>
                 </div>
               </div>
-<?php if ($bio !== ''): ?>
-              <p class="team-card__bio" id="bio-<?php echo e($key); ?>"><?php echo e($bio); ?></p>
-              <button type="button" class="team-card__more" aria-expanded="false" aria-controls="bio-<?php echo e($key); ?>"
-                      data-more="<?php echo e($c['more']); ?>" data-less="<?php echo e($c['less']); ?>" hidden><?php echo e($c['more']); ?></button>
+<?php if ($bio): ?>
+              <div class="team-card__bio" id="bio-<?php echo e($key); ?>">
+<?php foreach ((array) $bio as $para): ?>
+                <p><?php echo e($para); ?></p>
+<?php endforeach; ?>
+              </div>
+<?php endif; ?>
+              <div class="team-card__foot">
+<?php if ($bio): ?>
+                <button type="button" class="team-card__more" aria-expanded="false" aria-controls="bio-<?php echo e($key); ?>"
+                        data-more="<?php echo e($c['more']); ?>" data-less="<?php echo e($c['less']); ?>" hidden><?php echo e($c['more']); ?></button>
 <?php endif; ?>
 <?php if ($team['show_linkedin'] && $p['linkedin'] !== ''): ?>
-              <a class="team-card__linkedin" href="<?php echo e($p['linkedin']); ?>" target="_blank" rel="noopener" aria-label="<?php echo e($c['linkedin'] . ' ' . $p['name']); ?>">
-                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
+                <a class="team-card__linkedin" href="<?php echo e($p['linkedin']); ?>" target="_blank" rel="noopener" aria-label="<?php echo e($c['linkedin'] . ' ' . $p['name']); ?>">
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                </a>
 <?php endif; ?>
+              </div>
             </div>
           </li>
 <?php endforeach; ?>

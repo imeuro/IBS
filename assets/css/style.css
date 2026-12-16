@@ -834,7 +834,9 @@ body {
   gap: 15px;
 }
 
-@media (min-width: 768px) {
+/* Colonne affiancate solo da 1000 px: tra 768 e 980 px le tre colonne da 220 px
+   con i divisori non ci stavano e la pagina scorreva in orizzontale */
+@media (min-width: 1000px) {
   .footer__columns {
     flex-direction: row;
     gap: 3rem;
@@ -2299,96 +2301,39 @@ section .people-name * {
 }
 
 /* =============================
-   Meet Our Team: carosello delle persone
+   Meet Our Team: schede delle persone in griglia (3 + 3 su desktop)
    ============================= */
-.team-carousel {
+.team-grid {
   margin: 2.5rem 0 1rem;
 }
 
-.team-carousel__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-
-.section h2.team-carousel__title {
+.section h2.team-grid__title {
   font-size: 1.35rem;
-  margin: 0;
+  margin: 0 0 1.25rem;
 }
 
-.team-carousel__nav {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.team-carousel__nav[hidden] {
-  display: none;
-}
-
-.team-carousel__btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: 10px;
-  background: rgb(var(--giallo));
-  color: rgb(var(--blu));
-  cursor: pointer;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.team-carousel__btn:hover:not(:disabled) {
-  transform: translateY(-1px);
-}
-
-.team-carousel__btn:focus-visible {
-  outline: 2px solid rgb(var(--bianco));
-  outline-offset: 2px;
-}
-
-.team-carousel__btn:disabled {
-  background: rgba(var(--bianco), 0.12);
-  color: rgba(var(--bianco), 0.4);
-  cursor: default;
-}
-
-.team-carousel__track {
-  display: flex;
-  align-items: stretch;
+.team-grid__list {
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 1.25rem;
   margin: 0;
-  padding: 0 0 1rem;
+  padding: 0;
   list-style: none;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  overscroll-behavior-x: contain;
-  scrollbar-width: none;
 }
 
-.team-carousel__track::-webkit-scrollbar {
-  display: none;
+@media (min-width: 640px) {
+  .team-grid__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-.team-carousel__track:focus-visible {
-  outline: 2px solid rgb(var(--giallo));
-  outline-offset: 4px;
-  border-radius: 10px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .team-carousel__track {
-    scroll-behavior: auto;
+@media (min-width: 960px) {
+  .team-grid__list {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 .team-card {
-  flex: 0 0 min(280px, 82%);
-  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   background: rgb(var(--dark-blu));
@@ -2459,6 +2404,16 @@ section .people-name * {
   color: rgba(var(--bianco), 0.85);
 }
 
+.section .team-card__bio p {
+  margin: 0 0 0.75em;
+  font: inherit;
+  color: inherit;
+}
+
+.section .team-card__bio p:last-child {
+  margin-bottom: 0;
+}
+
 .team-card__bio.is-clamped {
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -2467,10 +2422,21 @@ section .people-name * {
   overflow: hidden;
 }
 
-/* Il pulsante sta sempre in fondo alla scheda: con le bio aperte i pulsanti restano allineati */
-.team-card__more {
+/* Piede della scheda, sempre in fondo: "Leggi tutto" a sinistra e LinkedIn a destra,
+   allineati tra le schede della stessa riga */
+.team-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
   margin-top: auto;
   padding-top: 0.5rem;
+}
+
+.team-card__more {
+  margin: 0;
+  padding-top: 0;
   padding-bottom: 0.25rem;
   padding-left: 0;
   padding-right: 0;
@@ -2490,7 +2456,7 @@ section .people-name * {
 }
 
 .team-card__linkedin {
-  margin-top: 1rem;
+  margin-left: auto;
   color: rgba(var(--bianco), 0.85);
   line-height: 0;
 }
@@ -2500,12 +2466,6 @@ section .people-name * {
   color: rgb(var(--giallo));
 }
 
-/* Su schermi larghi tre schede intere e l'inizio della successiva, come invito a scorrere */
-@media (min-width: 900px) {
-  .team-card {
-    flex-basis: clamp(260px, 30%, 330px);
-  }
-}
 
 /* Con la foto: la foto fa da sfondo; il tondo con le iniziali sta a cavallo del bordo
    inferiore della foto, con ruolo, nome e carica sulla stessa riga alla sua destra */

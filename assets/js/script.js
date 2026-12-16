@@ -36,9 +36,9 @@ if (document.body.dataset.page === 'demo') {
   safeImport('./demo-form.js');
 }
 
-// Carosello delle persone solo sulla pagina team
+// Schede del team (bio con "Leggi tutto") solo sulla pagina team
 if (document.body.dataset.page === 'team') {
-  safeImport('./team-carousel.js');
+  safeImport('./team.js');
 }
 
 // Importa il form candidature solo su lavora-con-noi.php
