@@ -8,9 +8,7 @@ if (DEVELOPMENT_MODE) {
 }
 
 // Configurazione email per candidature
-// PRIMA DELLA MESSA ONLINE: ripristinare daniela.connizzoli@ibslab.eu (indirizzo di test attivo)
-// define('JOB_EMAIL_TO', 'daniela.connizzoli@ibslab.eu'); // Email destinatario per candidature
-define('JOB_EMAIL_TO', 'hello@meuro.dev'); // Email destinatario per candidature
+define('JOB_EMAIL_TO', 'daniela.connizzoli@ibslab.eu'); // Email destinatario per candidature
 define('JOB_EMAIL_FROM', 'noreply@ibslab.eu'); // Email mittente
 define('JOB_EMAIL_SUBJECT', 'ibslab.eu - Nuova candidatura dal sito web');
 

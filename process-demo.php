@@ -5,10 +5,8 @@
  */
 require_once __DIR__ . '/config.php';
 
-// Destinatari delle richieste di demo
-// PRIMA DELLA MESSA ONLINE: destinatario definitivo solo antonio.attanasio@ibslab.eu, senza copia.
-// Per ora l'indirizzo di test, così le prove non arrivano al cliente.
-define('DEMO_EMAIL_TO', 'hello@meuro.dev');
+// Destinatari delle richieste di demo (concordati con IBS Lab: solo Antonio Attanasio, senza copia)
+define('DEMO_EMAIL_TO', 'antonio.attanasio@ibslab.eu');
 define('DEMO_EMAIL_CC', ''); // vuoto = nessuna copia
 define('DEMO_EMAIL_FROM', 'noreply@ibslab.eu');
 define('DEMO_EMAIL_SUBJECT', 'ibslab.eu - Nuova richiesta di demo Quality Reporting Hub 360');

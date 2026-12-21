@@ -2,9 +2,7 @@
 require_once __DIR__ . '/config.php';
 
 // Configurazione email (da spostare in config.php)
-// PRIMA DELLA MESSA ONLINE: ripristinare info@ibslab.eu (indirizzo di test attivo)
-// define('CONTACT_EMAIL_TO', 'info@ibslab.eu'); // Email destinatario
-define('CONTACT_EMAIL_TO', 'hello@meuro.dev'); // Email destinatario
+define('CONTACT_EMAIL_TO', 'info@ibslab.eu'); // Email destinatario
 define('CONTACT_EMAIL_FROM', 'noreply@ibslab.eu'); // Email mittente
 define('CONTACT_EMAIL_SUBJECT', 'ibslab.eu - Nuovo contatto dal sito web');
 
