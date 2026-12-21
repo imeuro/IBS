@@ -31,7 +31,7 @@ $GLOBALS['SITE_PAGES'] = [
         'priority' => '1.0',
     ],
     'compliance' => [
-        'slug' => ['it' => 'compliance-finanziaria', 'en' => 'financial-compliance', 'es' => 'cumplimiento-financiero'],
+        'slug' => ['it' => 'quality-reporting-hub-360', 'en' => 'quality-reporting-hub-360', 'es' => 'quality-reporting-hub-360'],
         'title' => [
             'it' => 'Quality Reporting Hub 360 per la compliance finanziaria | IBS Lab',
             'en' => 'Quality Reporting Hub 360 for financial compliance | IBS Lab',
