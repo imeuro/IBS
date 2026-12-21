@@ -8,7 +8,7 @@ RewriteBase /IBS/
 # IMPORTANTE: controlla che il file .php esista prima di reindirizzare
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(it|en|es)/([^/]+)/?$ $1/$2.php [L,QSA]
+RewriteRule ^(it|en|es)/([^/.]+)/?$ $1/$2.php [L,QSA]
 
 # Homepage per lingua (es: /it/ -> /it/index.php)
 RewriteCond %{REQUEST_FILENAME} !-f
