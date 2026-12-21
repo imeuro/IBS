@@ -1,0 +1,11 @@
+# File che git-ftp non deve mai caricare in produzione.
+# I pattern valgono sul percorso completo: ".htaccess" è solo quello della root,
+# i .htaccess di protezione di logs/, tools/ e uploads/ vengono caricati.
+
+# Il server ha il suo .htaccess (RewriteBase /), quello locale è per lo staging (/IBS/)
+.htaccess
+.htaccess.bak
+
+# File del repository, inutili sul server
+.gitignore
+.git-ftp-ignore
